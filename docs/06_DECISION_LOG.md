@@ -12185,9 +12185,11 @@ i32 end_gain_q15
   not objective restoration or Truth.
 - The independent final audit rejected the first unfrozen documentation
   package. Its formula, system-cost ledger, registry boundary, current S19
-  checkpoint, and prior-art wording required remediation. This candidate does
-  not claim GO; exact re-audit is mandatory before canonical commit/push. Every
-  finding is recorded in
+  checkpoint, and prior-art wording required remediation. One later reviewer
+  allowed the exact remediated tree as a local research commit, while a second
+  reviewer found the stale top-level S19 instruction and retained pending-audit
+  language. Both are corrected in the next candidate, which still requires an
+  exact binary re-audit before its corrective commit. Every finding is recorded in
   `docs/reviews/OWNER_P40_FROZEN_NEURAL_PRIORITY_PREFLIGHT_2026-08-10.md`.
 - This owner overlay maps to existing stable steps S31-S44 and S47-S52; panel
   `R204-63-V1` is not edited, shortened, renumbered, or reordered. S19 remains

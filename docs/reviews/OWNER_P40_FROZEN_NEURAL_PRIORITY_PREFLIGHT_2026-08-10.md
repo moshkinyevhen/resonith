@@ -1,7 +1,7 @@
 # OWNER-P40-01 Frozen-Neural Causal-Capture Priority Preflight
 
-Date: 2026-08-10  
-Status: **INDEPENDENT FINAL AUDIT NO-GO; REMEDIATED CANDIDATE RE-AUDIT REQUIRED**
+Date: 2026-08-10
+Status: **SECOND INDEPENDENT AUDIT NO-GO; CORRECTED CANDIDATE RE-AUDIT REQUIRED**
 
 ## Decision under review
 
@@ -42,10 +42,12 @@ resource bounds, and faithful unknown-sound reconstruction unacceptable.
 
 ## Independent challenge findings and candidate remediations
 
-The independent final review returned NO-GO for the unfrozen package and no
-authority for a new opcode, Main profile, version, release, Orkela change, or
--40% claim. This remediated candidate requires exact re-audit before commit or
-push. The findings are:
+The first independent final review returned NO-GO for the unfrozen package and
+no authority for a new opcode, Main profile, version, release, Orkela change,
+or -40% claim. The remediated package then received one narrow local-commit GO,
+but a second independent reviewer found a stale top-level S19 instruction and
+retained pending-audit wording. This corrected candidate requires exact
+re-audit before its corrective commit. The findings are:
 
 1. **Conflict with CIBS.** Current Main-0 prohibits per-sample neural
    inference. FNR is therefore an isolated research shadow. Existing Main-0
@@ -134,10 +136,11 @@ Acoustic DNA or Shared Capture changes the model.
 
 **PROPOSED GO, NOT YET EFFECTIVE:** document the owner priority and implement
 P40-A as the next isolated research shadow after a code-specific frozen
-preflight.  
+preflight.
 **PROPOSED CONDITIONAL GO, NOT YET EFFECTIVE:** P40-B after P40-A reporting and
 a separate exact graph, arithmetic, model, packer, decoder, and resource
-preflight.  
-**CURRENT NO-GO:** commit/push as canonical, normative syntax, decoder-profile
-change, release, Orkela update, or performance claim until the exact remediated
-candidate receives independent binary GO.
+preflight.
+**CURRENT NO-GO:** corrective commit, normative syntax, decoder-profile change,
+release, Orkela update, or performance claim until the exact corrected
+candidate receives independent binary GO. The already published research
+candidate commit is historical evidence and is not a canonical merge.

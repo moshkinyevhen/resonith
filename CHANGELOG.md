@@ -11,6 +11,13 @@ version.
 
 ### Evidence and repository history
 
+- Corrected the OWNER-P40 checkpoint after the initial synchronized research
+  candidate commit `2979b866ae56190e27a93dd85d3fe1625613b1fb`: S19 is
+  unambiguously preserved and owner-suspended at R-280, while the only next
+  authorized action is a separate P40-A code-specific preflight. Implementation
+  and real-audio execution remain blocked until that exact future preflight
+  receives independent binary GO. This correction changes no codec code,
+  syntax, ABI, version, Orkela behavior, or performance claim.
 - Recorded OWNER-P40-01 as the highest-priority research architecture:
   `MAF + Frozen Neural Residual + Acoustic DNA + Shared Capture Operator +
   Truth`. Added the prominent -40% target record, the strict Fidelity Core

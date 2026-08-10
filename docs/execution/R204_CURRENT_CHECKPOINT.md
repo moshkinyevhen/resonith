@@ -18,6 +18,15 @@ Repository branch: `codex/maf-neural-priority`
 Source base before the OWNER-P40-01 documentation package:
 `24e61650c3f46168614e69c045c6ee031644369a`
 
+Published OWNER-P40-01 research-candidate commit and current correction parent:
+`2979b866ae56190e27a93dd85d3fe1625613b1fb`
+
+The corrective candidate is the explicit five-file staged delta over that
+parent: the prominent priority record, English changelog, decision log, this
+checkpoint, and OWNER-P40 preflight. Its exact Git tree is bound by the external
+audit and subsequent commit receipt; embedding that tree hash in one of its own
+files would be self-referential.
+
 Worktree state: the R-278 through R-280 S19 implementation checkpoint is
 synchronized. OWNER-P40-01 is isolated in a dedicated documentation worktree.
 Unrelated R-205 evidence, profiler output, the R-243 fixture, and the user-owned
@@ -75,15 +84,17 @@ Incumbent identities:
 
 ## Active substep
 
-Begin S19 with the R-185/R-196 evidence-first protocol:
+OWNER-P40-01 is the active owner-prioritized research overlay. S19 remains
+preserved and owner-suspended at its implemented R-280 post-code checkpoint;
+no S19 execution is active.
 
-1. freeze the accepted-S12 incumbent, transient corpus, Opus identity, source
-   closure, candidate-cost model, decoder bounds, and minimal evidence budget;
-2. brainstorm and falsify sparse excitation-event, short local Innovation, and
-   no-change alternatives without mixing stochastic or harmonic ownership;
-3. define pre-echo, onset, complete-byte, decoder-work, memory, random-access,
-   fallback, long-first, and full R-198 admission predicates;
-4. obtain independent binary pre-code GO before implementation.
+The next candidate is P40-A, a bit-exact conditional-entropy shadow over the
+incumbent Truth symbols. Before code it must receive a separate R-185/R-196
+preflight that freezes the accepted S12 incumbent and Truth tokenization, model
+family and registry, train/validation/test split, complete stream and system
+cost ledgers, resource bounds, actual-decoder comparison, long-first order, and
+maximum-effort official Opus frontier. The documentation overlay alone grants
+no implementation or execution authority.
 
 ## Frozen identities
 
@@ -1495,13 +1506,19 @@ recoverable:
 - S53-S63: pending optimization, platform, player, release, and post-release
   steps.
 
-Current OWNER-P40 evidence status is independent final-audit NO-GO pending
-re-audit of the remediated documentation candidate. Main-0, CIBS, ABI, VERSION,
-Orkela, and codec output remain unchanged. No performance result exists.
+The first OWNER-P40 documentation candidate received an independent NO-GO and
+was remediated. The resulting research candidate was synchronized as commit
+`2979b866ae56190e27a93dd85d3fe1625613b1fb`. A later exact-tree review found
+this checkpoint's stale S19 instruction, retained pending-audit wording, and
+missing synchronized-correction changelog identity; this five-file correction
+still requires exact re-audit. Main-0, CIBS, ABI, VERSION, Orkela, and codec
+output remain unchanged. No performance result exists.
 
-The next safe action is a code-specific R-185/R-196 preflight for P40-A: freeze
-the incumbent Truth tokenization and model family; implement one bit-exact
-conditional-entropy shadow; run full Mozart and long speech first; then run the
-complete registered comparison against the immediately preceding Resonith
-generation and a freshly swept maximum-effort official Opus frontier before
-P40-B begins.
+The next safe action is only a code-specific R-185/R-196 preflight for P40-A.
+It must freeze the incumbent Truth tokenization, model family and registry,
+train/validation/test split, complete stream and system ledgers, resource
+bounds, long-first order, actual-decoder comparison, and maximum-effort
+official Opus frontier. Implementation remains blocked until an independent
+binary GO for that exact frozen preflight. After such GO, the separately
+authorized P40-A implementation and its complete report must finish before
+P40-B may begin.

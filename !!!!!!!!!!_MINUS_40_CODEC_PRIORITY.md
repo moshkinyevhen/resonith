@@ -1,7 +1,7 @@
 # Resonith -40% Architecture Priority
 
-Status: **OWNER-ACCEPTED RESEARCH PRIORITY**  
-Decision: **OWNER-P40-01**  
+Status: **OWNER-ACCEPTED RESEARCH PRIORITY**
+Decision: **OWNER-P40-01**
 Date: **2026-08-10**
 
 > **TARGET, not a measured result:** make a decoded Resonith Fidelity stream no
