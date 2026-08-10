@@ -2,6 +2,7 @@
 
 | File | Destination |
 |---|---|
+| [../!!!!!!!!!!_MINUS_40_CODEC_PRIORITY.md](../!!!!!!!!!!_MINUS_40_CODEC_PRIORITY.md) | OWNER-P40-01 MAF plus frozen-neural causal-capture priority, target budget, output boundary, and gates |
 | [00_CHARTER_AND_NORTH_STAR.md](00_CHARTER_AND_NORTH_STAR.md) | Mission, scope and invariants |
 | [01_MAF_ARCHITECTURE.md](01_MAF_ARCHITECTURE.md) | Memory-oriented Acoustic Field Architecture |
 | [02_ENCODER_COMPILER.md](02_ENCODER_COMPILER.md) | Live, Studio and Foundry encoder |
@@ -24,9 +25,10 @@
 | [19_LATENT_SOURCE_PATTERN_FIELD.md](19_LATENT_SOURCE_PATTERN_FIELD.md) | R-159/R-160 anonymous fields, sparse motif grammar, prior art, implementation, and kill gates |
 | [20_LSPF_MASTER_EXECUTION_PLAN.md](20_LSPF_MASTER_EXECUTION_PLAN.md) | R-161 priority lock, work packages, evidence artifacts, Orkela coupling, and promotion gates |
 | [21_MAF_CAUSAL_MEMORY.md](21_MAF_CAUSAL_MEMORY.md) | Permanent causal-simplicity invariant and anti-complexity checklist |
-| [22_PER_TRACK_CAUSAL_FOUNDRY.md](22_PER_TRACK_CAUSAL_FOUNDRY.md) | R-182 whole-track self-supervised causal learning, bounded compilation, and evidence gates |
+| [22_PER_TRACK_CAUSAL_FOUNDRY.md](22_PER_TRACK_CAUSAL_FOUNDRY.md) | R-182 whole-track learning plus OWNER-P40-01 Acoustic DNA, Shared Capture, and Fidelity/Enhancement boundaries |
 | [23_CONTINUOUS_63_STEP_EXECUTION_PANEL.md](23_CONTINUOUS_63_STEP_EXECUTION_PANEL.md) | R-204 immutable 63-step operational view with stable IDs and canonical-plan mapping |
 | [execution/R204_CURRENT_CHECKPOINT.md](execution/R204_CURRENT_CHECKPOINT.md) | Mutable R-204 resumable status, identities, blocker, and next safe action |
+| [reviews/OWNER_P40_FROZEN_NEURAL_PRIORITY_PREFLIGHT_2026-08-10.md](reviews/OWNER_P40_FROZEN_NEURAL_PRIORITY_PREFLIGHT_2026-08-10.md) | OWNER-P40-01 candidate preflight, final-audit NO-GO findings, and remediation boundary |
 | [reviews/R205_V26_RECORD_STATE_MATRIX_V19_AUDIT_RESULT_2026-08-01.md](reviews/R205_V26_RECORD_STATE_MATRIX_V19_AUDIT_RESULT_2026-08-01.md) | Independent V19 NO-GO on parent/role observation, pre-parser identity, cwd, security scope, and in/out-length closure |
 | [reviews/R205_V26_RECORD_STATE_MATRIX_V20_PARENT_ROLE_IDENTITY_HANDSHAKE_2026-08-01.md](reviews/R205_V26_RECORD_STATE_MATRIX_V20_PARENT_ROLE_IDENTITY_HANDSHAKE_2026-08-01.md) | Frozen V20 parent/role split, shared launch-target identity, pre-parser GO gates, exact cwd, and scoped Win32 identity contract |
 | [reviews/R205_V26_RECORD_STATE_MATRIX_V20_AUDIT_RESULT_2026-08-01.md](reviews/R205_V26_RECORD_STATE_MATRIX_V20_AUDIT_RESULT_2026-08-01.md) | Independent V20 NO-GO on helper EOF proof, root/path grammar and bounds, hard-link join, and helper source-contract scope |

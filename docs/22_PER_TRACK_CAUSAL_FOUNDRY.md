@@ -57,6 +57,67 @@ interference that have cheaper explanations.
 The learned fields are anonymous. A field may combine or split physical
 instruments if that produces the shorter exact decoded explanation.
 
+## OWNER-P40-01 shared-prior extension
+
+The active highest-priority Foundry composition is:
+
+\[
+\begin{aligned}
+A_c &= MAFRender_c(State,Events,SourceStochastic),\\
+M_c &= Capture_{\psi,c}(A)+MixtureStochastic_c,\\
+N_c &= F_{\Theta}(Z_c,M_c,Q_c;\Delta),\\
+Fidelity_c &= M_c+N_c+Truth_c.
+\end{aligned}
+\]
+
+- `Theta` is one pre-evaluation registered immutable bounded integer residual
+  prior shared by held-out files in the declared decoder profile. `Z_c` is the
+  paid latent. `Q_c` is limited to bounded decoder-visible causal state within
+  the current reset/checkpoint domain.
+- `Delta_s` is paid quantized Acoustic DNA that adapts a file or anonymous
+  component. It is accepted only when its complete savings exceed its payload
+  and decoder cost.
+- `Capture_psi` is distinct from a per-source route. It represents one shared
+  recurring convolutional/spectral/channel operator whose packed parameters,
+  state, checkpoints, and work are charged once and whose effects are applied
+  to eligible anonymous components.
+- source-domain stochastic lanes pass through Capture; mixture-domain
+  stochastic lanes are added after it;
+- `Truth_c` is computed only after all independently decoded fields are mixed.
+
+The model does not require a label such as voice, violin, rain, room, or
+microphone. A latent component is useful only when the actual independent
+decode makes the complete Fidelity description smaller or creates a better
+eligible quality point. Non-identifiable decompositions remain legal
+compression variables, never physical claims.
+
+Frozen Neural Residual is a research shadow until a separate profile gate
+passes; it does not silently weaken the current prohibition on arbitrary or
+per-sample neural Main-0 inference. The first graph is fixed, int8, identified
+by normative ID and SHA-256, bounded in operations and memory, independent of
+network access, and paired with byte-identical incumbent direct-Truth fallback.
+Its registry and data split freeze before held-out evaluation; post-hoc model
+registration is forbidden.
+
+## Fidelity and Restored Master boundary
+
+The Foundry produces two logically isolated products:
+
+1. **Fidelity Core** reconstructs the input microphone PCM. This is the only
+   stream used for lossless, waveform, quality, codec-admission, and Opus
+   comparisons.
+2. **Restored Master View** may replace the estimated Capture operator, remove
+   selected noise or reverberation, or render another space. It is separately
+   signalled, charged, discardable, and user-switchable. It never enters Core
+   reference state, entropy context, checkpoints, concealment, or future
+   prediction.
+
+Enabling, disabling, rejecting, corrupting, or omitting the Restored Master
+payload must leave Fidelity bytes, state, and decoded PCM identical. An
+objective restoration claim requires independently acquired clean/stem/RIR or
+calibration evidence; otherwise only blinded preference or usefulness may be
+reported.
+
 ## Training algorithm
 
 ### 1. Phase-preserving observation

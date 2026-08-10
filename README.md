@@ -19,6 +19,16 @@ acoustic atoms. The encoder may use score transcription, source separation,
 instrument recognition, and large neural teacher models. The normative
 decoder executes only a small, bounded, deterministic integer acoustic ISA.
 
+**ACTIVE OWNER-ACCEPTED RESEARCH PRIORITY:** evaluate
+`MAF + Frozen Neural Residual + Acoustic DNA + Shared Capture Operator + Truth`
+as the owner-selected highest-priority falsifiable path to the **TARGET** of at
+least 40% fewer complete
+Fidelity bytes than a freshly swept maximum-effort official Opus frontier at
+no-worse registered quality. Persistent relational laws remain the lifetime
+mechanism; timestamp removal alone is not the rate-distortion claim. Frozen
+Neural Residual is not yet a Main-0 requirement or admitted opcode. See the
+prominent [Resonith -40% architecture priority](!!!!!!!!!!_MINUS_40_CODEC_PRIORITY.md).
+
 **ACCEPTED:** Main-0 includes **CIBS — Cached Integer Basis Synthesis**. A
 compact latent is materialized once by a fixed integer synthesis graph into an
 immutable timbre, filter, or control Basis. The real-time sample loop then uses
@@ -104,6 +114,7 @@ The first portable decoder subset is documented in
 
 ## Documentation
 
+- [Prominent -40% architecture priority](!!!!!!!!!!_MINUS_40_CODEC_PRIORITY.md)
 - [Documentation index](docs/INDEX.md)
 - [Charter and North Star](docs/00_CHARTER_AND_NORTH_STAR.md)
 - [MAF architecture](docs/01_MAF_ARCHITECTURE.md)

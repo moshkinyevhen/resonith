@@ -151,6 +151,31 @@ Never present a **TARGET** or **HYPOTHESIS** as a measured result.
     unadmitted experiment. Stage explicit files from a mixed worktree, never
     `git add -A`, and record push/PR/release state truthfully. A pushed commit
     is synchronization, not evidence admission or release.
+23. Apply OWNER-P40-01 as the highest-priority Resonith research direction:
+    `MAF + Frozen Neural Residual + Acoustic DNA + Shared Capture Operator +
+    Truth`. Persistent relational laws remain a state-lifetime mechanism, not
+    the primary -40% rate-distortion claim. The -40% figure is a TARGET until
+    actual-decoder evidence passes. Frozen Neural Residual is initially an
+    isolated research shadow: it MUST use a registered finite integer graph,
+    immutable model ID and hash, explicit model/adapter/capture bytes, bounded
+    operations and memory, and byte-identical incumbent direct-Truth fallback.
+    It does not amend Main-0, CIBS, the bitstream, ABI, VERSION, or Orkela until
+    a separate
+    admission gate passes. Fidelity Core targets input microphone PCM and is
+    the only output eligible for codec, lossless, waveform, and Opus claims.
+    Any Restored Master or enhancement view is separately signalled, paid,
+    discardable, user-switchable, excluded from Core reference state, and
+    cannot offset a Fidelity regression. Use
+    `!!!!!!!!!!_MINUS_40_CODEC_PRIORITY.md` as the short cross-task priority
+    record and preserve the immutable `R204-63-V1` step IDs while mapping this
+    owner priority onto their existing mechanisms.
+    Freeze the finite model registry and train/validation/evaluation split
+    before held-out evaluation; any value selected using an evaluation item is
+    per-file payload. Publish complete Fidelity stream bytes separately from
+    decoder/system footprint, including model ROM/code/tables/distribution,
+    RAM, operations, startup, latency, energy where measurable, license, and
+    predeclared `N=1` plus deployment-amortized views under the same convention
+    for Opus.
 
 ## Repository language
 

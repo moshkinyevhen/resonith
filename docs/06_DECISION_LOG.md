@@ -12134,3 +12134,64 @@ i32 end_gain_q15
 - No codec, RDO, threshold, or resource-ceiling change is made. The exact
   rationale and gate are in
   `docs/reviews/R280_S19_RSS_ABI_REMEDIATION_2026-08-03.md`.
+
+## OWNER-P40-01 - Frozen-neural causal-capture highest priority
+
+- Date: 2026-08-10
+- Status: **OWNER-ACCEPTED RESEARCH PRIORITY; FORMAT AND PERFORMANCE UNADMITTED**.
+- The owner reprioritized the next Resonith research execution to
+  `MAF + Frozen Neural Residual + Acoustic DNA + Shared Capture Operator +
+  Truth`. Relational progress, sparse metric anchors, and persistent laws
+  remain mechanisms for long state lifetime; timestamp removal is no longer
+  the primary -40% compression thesis.
+- The stages are typed separately: `A = MAFRender(State, Events,
+  SourceStochastic)`; `M = Capture_psi(A) + MixtureStochastic`;
+  `N = F_Theta(Z, M, Q; Delta)`; `Fidelity = M + N + Truth`. `Z` is the paid
+  latent and `Q` contains only bounded decoder-visible causal/page state.
+  `Delta` is fully paid quantized Acoustic DNA; `Capture_psi` is a fully paid
+  shared room/microphone/channel/mastering operator; one independent Truth
+  remains authoritative.
+- The -40% goal is a **TARGET**: complete Resonith Fidelity bytes at most 60%
+  of a freshly swept maximum-effort official Opus frontier at no-worse
+  registered Fidelity quality. No current result satisfies or tests this
+  statement. The retained 7,002,186-byte full-Mozart Opus diagnostic implies a
+  historical 4,201,311-byte target, but it is not a full per-file Opus
+  frontier and must be replaced before a claim.
+- The first generation is a bit-exact learned conditional-entropy shadow over
+  incumbent Truth. The second, separately preflighted generation is one fixed
+  int8 residual-only graph consuming a paid latent, synthesized MAF/Capture
+  signal, and bounded decoder-visible causal/page state.
+  Acoustic DNA and Shared Capture follow as independent ablations; only then
+  may a global integrated candidate be formed.
+- Results publish complete Fidelity stream bytes separately from the full
+  decoder/system footprint. The finite model registry and data split freeze
+  before held-out evaluation; any value chosen with an evaluation item is
+  per-file payload, and post-hoc registration is forbidden. System reporting
+  includes model ROM/code/tables/distribution, RAM, operations, startup,
+  latency, energy where measurable, license, and predeclared `N=1` plus
+  deployment-amortized views using the same convention for Opus.
+- Existing Main-0 and CIBS rules remain unchanged. FNR is **RESEARCH** until a
+  separate admission gate freezes its graph, weights, quantizers, arithmetic,
+  model ID/hash, distribution, operations, memory, latency, seek, corruption,
+  independent decoder, complete bytes, and byte-identical incumbent
+  direct-Truth fallback.
+  Arbitrary graphs, downloaded code, cloud inference, semantic decoder inputs,
+  and floating normative behavior remain prohibited.
+- Fidelity Core alone targets input microphone PCM and alone may satisfy
+  lossless, waveform, codec, quality, or Opus gates. Restored Master is an
+  optional, separately signalled, charged, discardable, user-switchable view
+  that never feeds Core prediction or reference state. Without independently
+  acquired clean/stem/RIR/calibration evidence it is a rendering hypothesis,
+  not objective restoration or Truth.
+- The independent final audit rejected the first unfrozen documentation
+  package. Its formula, system-cost ledger, registry boundary, current S19
+  checkpoint, and prior-art wording required remediation. This candidate does
+  not claim GO; exact re-audit is mandatory before canonical commit/push. Every
+  finding is recorded in
+  `docs/reviews/OWNER_P40_FROZEN_NEURAL_PRIORITY_PREFLIGHT_2026-08-10.md`.
+- This owner overlay maps to existing stable steps S31-S44 and S47-S52; panel
+  `R204-63-V1` is not edited, shortened, renumbered, or reordered. S19 remains
+  preserved and owner-suspended at the implemented R-280 post-code checkpoint;
+  it can resume without reinterpretation.
+- Canonical short record:
+  `!!!!!!!!!!_MINUS_40_CODEC_PRIORITY.md`.

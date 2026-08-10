@@ -2297,6 +2297,107 @@ SHALL report all three device fields and all CUDA work events as exactly zero,
 irrespective of a non-zero caller device ceiling. Device usage SHALL NOT be
 estimated or fabricated.
 
+### 14.32 Frozen-neural causal-capture research admission boundary
+
+Status: **OWNER-ACCEPTED RESEARCH PRIORITY; NOT MAIN-0 SYNTAX**.
+
+The highest-priority future-profile candidate is:
+
+\[
+\begin{aligned}
+A_c &= MAFRender_c(State,Events,SourceStochastic),\\
+M_c &= Capture_{\psi,c}(A)+MixtureStochastic_c,\\
+N_c &= F_{\Theta}(Z_c,M_c,Q_c;\Delta),\\
+Fidelity_c &= M_c+N_c+Truth_c.
+\end{aligned}
+\]
+
+This clause defines the admission boundary for research. It does not allocate
+an opcode, section, flag, ABI, profile, level, or model registry entry and does
+not change any conforming Main-0 decoder.
+
+Before a Frozen Neural Residual candidate can amend this specification, a
+separate revision SHALL freeze:
+
+- one finite integer graph and its canonical model ID and SHA-256;
+- all weights, quantizers, tensor layouts, rounding, shifts, saturation,
+  overflow, update, reset, and failure behavior;
+- maximum model ROM, working memory, operations per output sample, startup,
+  latency, page span, state, checkpoints, seek cost, and corruption span;
+- model distribution and license without executable code, network access,
+  downloaded graphs, cloud inference, or semantic decoder inputs;
+- an independent portable decoder and byte-identical fallback to the incumbent
+  direct-Truth syntax and decoded PCM;
+- a complete byte ledger for model, Acoustic DNA, laws, events, Capture,
+  stochastic/transient state, latent, Truth, container, alignment, index,
+  integrity, checkpoints, and fallback;
+- cross-platform deterministic hashes and actual-decoder quality evidence.
+
+`F_Theta` SHALL receive only the paid latent `Z`, the already synthesized MAF
+and Capture signal `M`, and bounded decoder-visible causal state `Q`. `Q` MAY
+contain already decoded state/samples since the current independently
+decodable page reset or complete checkpoint; it SHALL NOT contain future PCM,
+encoder-only features, semantic labels, or hidden source observations. The
+profile SHALL define exact reset, page, checkpoint, maximum-history, and state
+transition behavior. Source-domain stochastic lanes SHALL be rendered before
+Capture; separately owned mixture-domain stochastic lanes MAY be added after
+Capture.
+
+`Delta` Acoustic DNA and `Capture_psi` SHALL be paid payloads unless their exact
+immutable values are in a finite registry frozen before held-out evaluation as
+part of the declared decoder profile.
+Moving samples or coefficients into either payload does not remove their byte,
+memory, operation, startup, or distribution cost.
+
+Every evaluation SHALL publish two ledgers. `complete Fidelity stream bytes`
+includes every per-file container, model ID, Acoustic DNA, Capture, law, event,
+stochastic/transient, latent, Truth, alignment, index, checkpoint, integrity,
+and fallback byte. `decoder/system footprint` includes exact model ROM, code,
+tables, distribution/download bytes, RAM, operations, startup, latency, energy
+where measurable, and license. The installed-model footprint SHALL be reported
+at `N=1` and at one predeclared deployment amortization `N`, using the same
+convention for Opus. Any weight, adapter, Capture value, registry entry, or
+table selected using an evaluation item SHALL instead be counted as per-file
+payload. Post-hoc registry admission is forbidden.
+
+The first admissible experiment SHALL be a conditional-entropy shadow
+`P_Phi(TruthSymbol_i | bounded decoder-visible context)` that contains no
+sample predictor and preserves incumbent decoded PCM bit for bit. A later
+residual predictor SHALL
+compete with direct Truth on every independently decodable page. The -40%
+objective remains a **TARGET** until complete Resonith Fidelity stream bytes
+are at
+most 60% of a freshly swept maximum-effort official Opus frontier at no-worse
+registered Fidelity quality through actual independent decoders.
+
+#### 14.32.1 Fidelity Core and Restored Master isolation
+
+Fidelity Core targets the input microphone PCM. It is the only output eligible
+for lossless conformance, waveform fidelity, codec admission, or Opus
+comparison.
+
+A Restored Master or enhancement view SHALL be separately signalled, charged,
+discardable, and user-switchable. Removing, disabling, rejecting, corrupting,
+or failing to support it SHALL leave Fidelity bytes, decoded PCM, state,
+references, entropy context, checkpoints, concealment, and future prediction
+identical. Enhancement SHALL NOT be a Core reference and SHALL NOT compensate
+for a Core regression.
+
+From one mixture, a dry source, stem set, microphone transfer, room response,
+or physical emitter is not generally identifiable. An objective restoration
+claim therefore requires an independently acquired target not derived solely
+from the same degraded PCM. Otherwise only labelled blinded preference or
+usefulness MAY be reported.
+
+#### 14.32.2 Persistent progress is not removal of observable ordering
+
+A future candidate MAY replace repeated regular per-object timestamps with
+persistent state, causal relations, progress laws, and sparse metric anchors.
+It SHALL retain ordered output samples, the rational sample rate, exact event
+ordering, sufficient seek/checkpoint state, and the hardware-facing output
+counter. No conformance or compression claim may state that the codec is
+literally time-free.
+
 ## 15. Security
 
 Decoder MUST:

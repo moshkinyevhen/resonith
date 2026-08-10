@@ -75,6 +75,9 @@ Numbers from papers are statements made by the authors prior to independent repr
 
 - [SoundStream: An End-to-End Neural Audio Codec](https://arxiv.org/abs/2107.03312)
 - [High Fidelity Neural Audio Compression / EnCodec](https://arxiv.org/abs/2210.13438)
+- [High-Fidelity Audio Compression with Improved RVQGAN / Descript Audio Codec](https://arxiv.org/abs/2306.06546)
+- [Universal Sound Separation](https://research.google/pubs/universal-sound-separation/)
+- [SD-Codec: Source Disentanglement for Neural Audio Coding](https://arxiv.org/abs/2409.11228)
 - [A Real-Time Wideband Neural Vocoder at 1.6 kb/s Using LPCNet](https://arxiv.org/abs/1903.12087)
 - [Google: Neural Speech and Audio Coding](https://research.google/pubs/neural-speech-and-audio-coding-2/)
 - [FocalCodec](https://openreview.net/forum?id=7Z3wQSu3mH)

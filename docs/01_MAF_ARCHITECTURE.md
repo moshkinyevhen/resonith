@@ -11,7 +11,8 @@ There is no need to transmit the oscillations again every 10–20 ms. Resonith s
 1. long-lived acoustic cause;
 2. a rare change in its law;
 3. objective innovation, which the model did not explain;
-4. optional perceptual detail that is not true.
+4. non-authoritative perceptual synthesis, excluded from Fidelity and every
+   reference state.
 
 \[
 Audio(t)=
@@ -715,3 +716,50 @@ making model memory free. A learned law wins only when its reusable state
 removes more final-Truth bytes than the law, Basis, events, routes, and
 checkpoints add. The detailed algorithm and gates are in
 [22_PER_TRACK_CAUSAL_FOUNDRY.md](22_PER_TRACK_CAUSAL_FOUNDRY.md).
+
+## 30. Frozen-neural causal-capture research priority
+
+OWNER-P40-01 makes the following the highest-priority research composition:
+
+\[
+\begin{aligned}
+A_c &= MAFRender_c(State,Events,SourceStochastic),\\
+M_c &= Capture_{\psi,c}(A)+MixtureStochastic_c,\\
+N_c &= F_{\Theta}(Z_c,M_c,Q_c;\Delta),\\
+Fidelity_c &= M_c+N_c+Truth_c.
+\end{aligned}
+\]
+
+`Theta` is one pre-evaluation registered immutable finite integer residual
+model shared by held-out files. `Z_c` is a paid learned latent and `Q_c`
+contains only bounded decoder-visible causal/page state. `Delta` is paid
+quantized Acoustic DNA for a file or anonymous
+component. `Capture_psi` is one paid recurring channel, room, microphone, or
+mastering transform. MAF state and events keep useful laws alive; the final
+Truth remains the universal authority.
+
+This composition is an accepted priority and a falsifiable architecture, not
+an admitted Main-0 mode or measured -40% result. The first implementation is a
+bit-exact conditional-entropy shadow, followed by one bounded int8
+residual-only graph conditioned solely on decoder-available MAF state. No
+arbitrary graph, downloaded code, cloud dependency, semantic label, or
+floating normative behavior enters the Core. Every model, adapter, capture,
+latent, event, Truth, index, integrity, and checkpoint byte is charged. The
+finite model registry and data split freeze before held-out evaluation; any
+model value selected with an evaluation item becomes per-file payload.
+
+The two output contracts are disjoint:
+
+- **Fidelity Core** targets the input microphone PCM and alone participates in
+  lossless conformance, codec admission, and Opus comparison.
+- **Restored Master View** is optional, separately signalled and charged,
+  discardable, user-switchable, and never feeds future Core prediction. It is
+  a rendering hypothesis unless independent clean, stem, microphone, or room
+  references establish an objective target.
+
+Anonymous sources, room state, microphone response, and Acoustic DNA are
+latent compression variables, not assertions about the physically true
+recording scene. A shorter factorization wins only through actual decoded
+Fidelity bytes, quality, and declared decoder cost. Details and gates are in
+[the prominent priority record](../!!!!!!!!!!_MINUS_40_CODEC_PRIORITY.md) and
+[the whole-track Foundry](22_PER_TRACK_CAUSAL_FOUNDRY.md).

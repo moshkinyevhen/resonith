@@ -204,14 +204,26 @@ Correct goals:
 
 ## 7. My priority
 
-1. Implement `TIMBRE_BASIS` oracle and CIBS integer kernel simultaneously.
-2. Compare `LIFTING_ONLY`, `RAW_BASIS` and `CIBS_LATENT` with full bitstreams.
-3. Measure the share of total bitrate occupied by Basis payloads. If they use
-   only 5% of the stream, even ideal Basis compression cannot be revolutionary.
-4. Add a motif macro after stable multi-atom tracks appear.
-5. Develop the generative layer in parallel, but never mix it with
-   Truth benchmarks.
+OWNER-P40-01 supersedes the former CIBS-first research order without removing
+CIBS or its evidence. The highest-priority composition is:
 
-This preserves the maximum potential gain. Decision R-014 includes the small
-bounded CIBS kernel in advance; the experiment selects a specific model and
-measures its actual value.
+```text
+MAF + Frozen Neural Residual + Acoustic DNA + Shared Capture Operator + Truth
+```
+
+Implementation order:
+
+1. Run a bit-exact learned conditional-entropy shadow over incumbent Truth.
+2. Add one small registered int8 residual-only model conditioned by MAF state.
+3. Measure a paid quantized Acoustic DNA adapter on long material first.
+4. Measure Shared Capture independently before combining it with the adapter.
+5. Integrate only retained Pareto mechanisms under one complete-cost RDO.
+6. Keep Fidelity Core and optional Restored Master strictly isolated.
+
+`TIMBRE_BASIS`, CIBS, motifs, persistent events, anonymous source proposals,
+and room/route laws become candidate features inside this objective. They are
+not individually presumed to provide the -40% **TARGET**. The direct-Truth
+incumbent remains available on every page and input.
+
+The prominent owner record is
+[!!!!!!!!!!_MINUS_40_CODEC_PRIORITY.md](../!!!!!!!!!!_MINUS_40_CODEC_PRIORITY.md).

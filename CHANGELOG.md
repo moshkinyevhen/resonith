@@ -11,6 +11,14 @@ version.
 
 ### Evidence and repository history
 
+- Recorded OWNER-P40-01 as the highest-priority research architecture:
+  `MAF + Frozen Neural Residual + Acoustic DNA + Shared Capture Operator +
+  Truth`. Added the prominent -40% target record, the strict Fidelity Core
+  versus optional Restored Master boundary, complete stream/system accounting,
+  bounded frozen-integer decoder requirements, an entropy-first implementation
+  sequence, candidate preflight, and an unchanged `R204-63-V1` mapping. This
+  documentation checkpoint admits no codec syntax, version, release, Orkela
+  change, or measured performance claim.
 - Preserved the R-278 through R-280 S19 implementation checkpoint without
   claiming codec admission. The persistent TSE1 callback session, optional
   all-or-none native capability, terminal complete runner, and typed fail-closed

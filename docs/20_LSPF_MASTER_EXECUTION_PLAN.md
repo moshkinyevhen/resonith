@@ -686,3 +686,60 @@ now explicit and focused tests pass, without changing the S19 algorithm or its
 limits. Root-b evidence remains immutable. One fresh root-c command remains
 blocked until the exact post-code manifest receives independent GO. S19 stays
 active and S20 stays blocked.
+
+## 21. OWNER-P40-01 highest-priority research overlay
+
+On 2026-08-10 the owner reprioritized the next research execution to:
+
+```text
+MAF + Frozen Neural Residual + Acoustic DNA + Shared Capture Operator + Truth
+```
+
+This is a priority overlay, not a silent amendment of panel `R204-63-V1`.
+Every one of its 63 IDs remains unchanged. The implemented R-280 S19 post-code
+checkpoint is owner-suspended, not discarded, while the smallest P40 shadow is
+evaluated. The overlay specializes existing steps as follows:
+
+- S31-S32: anonymous decomposition and Acoustic DNA proposal/evidence;
+- S35-S38: Shared Capture, channel route, room, microphone, and resonator
+  ablations;
+- S39-S40: one complete-byte, Fidelity-quality, and decoder-cost RDO;
+- S41-S42: persistent state plus learned conditional entropy;
+- S43-S44: registered bounded learned decoder assets and portability gates;
+- S47-S48: GPU training/search acceleration with portable decoder identity;
+- S49-S50: smart local proposers and deterministic final admission;
+- S51-S52: only later integration of admitted syntax and complete conformance.
+
+The overlay executes in frozen generations:
+
+1. **P40-A conditional-entropy shadow.** The decoded incumbent PCM is
+   bit-identical. It contains no sample predictor. Model/table and complete
+   stream bytes are counted. Full Mozart
+   and long speech run first; the complete registered comparison follows before
+   another algorithm generation.
+2. **P40-B frozen residual shadow.** One registered finite int8 graph consumes
+   a paid latent, synthesized MAF/Capture signal, and only bounded
+   decoder-visible causal state. A byte-identical incumbent direct-Truth
+   alternative remains available per independently decodable page.
+3. **P40-C Acoustic DNA.** Add one bounded paid adapter and compare it against
+   the exact P40-B incumbent.
+4. **P40-D Shared Capture.** Add the common capture operator as a separate
+   ablation; do not hide adapter or residual regressions inside it.
+5. **P40-E integrated candidate.** Retain only mechanisms with complete
+   Pareto evidence and test the hard `<= 60% of Opus` target at no-worse
+   Fidelity quality.
+6. **P40-F Restored Master.** Optional and isolated; it cannot satisfy any
+   codec or Opus gate.
+
+Every P40 algorithm generation follows R-185/R-196 before code and R-198 after
+implementation. It is compared against the immediately preceding accepted
+Resonith generation and a freshly swept maximum-effort official Opus frontier
+through actual decoders. Main-0, CIBS, ABI, VERSION, Orkela, and the stable
+panel remain unchanged until a separate admission gate explicitly changes
+them. The complete owner target and byte budget are in
+[the prominent -40% priority record](../!!!!!!!!!!_MINUS_40_CODEC_PRIORITY.md).
+
+Every P40 report keeps complete Fidelity stream bytes distinct from the
+decoder/system footprint. Registry and data splits freeze before held-out
+evaluation, post-hoc registration is forbidden, and anything selected using an
+evaluation item is per-file payload.

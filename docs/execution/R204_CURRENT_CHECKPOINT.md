@@ -13,15 +13,16 @@ Panel SHA-256:
 Canonical plan:
 `docs/20_LSPF_MASTER_EXECUTION_PLAN.md`
 
-Repository branch: `codex/maf-s15-s12-restart`
+Repository branch: `codex/maf-neural-priority`
 
-Repository source base before the R-278 through R-280 checkpoint package:
-`dd6826dfd00d42ef121a24c2d3df4d419a697533`
+Source base before the OWNER-P40-01 documentation package:
+`24e61650c3f46168614e69c045c6ee031644369a`
 
-Worktree state: the explicit R-278 through R-280 S19 implementation allowlist
-is ready for a checkpoint commit. Unrelated R-205 evidence, profiler output,
-the R-243 fixture, and the user-owned planning directory are outside this
-checkpoint and must not be staged, moved, modified, or removed.
+Worktree state: the R-278 through R-280 S19 implementation checkpoint is
+synchronized. OWNER-P40-01 is isolated in a dedicated documentation worktree.
+Unrelated R-205 evidence, profiler output, the R-243 fixture, and the user-owned
+planning directory remain outside this package and must not be staged, moved,
+modified, or removed.
 
 Historical `git status --porcelain=v1 -uall` identity at the R-205 V26
 implementation checkpoint (retained evidence, not the current worktree):
@@ -35,8 +36,9 @@ implementation checkpoint (retained evidence, not the current worktree):
 - `S01`–`S18`: resolved. S17 is terminal no-change for exact R-271 after a
   profile-bound failure; S18 is not applicable because no S17 candidate was
   published.
-- `S19`: active; R-280 implementation complete and exact post-code execution
-  audit pending.
+- `S19`: preserved and owner-suspended at the implemented R-280 post-code
+  checkpoint while OWNER-P40-01 executes its smallest isolated
+  conditional-entropy shadow.
 - `S20`–`S63`: pending.
 
 Accepted evidence: R-223 independently admits the saved R-221 complete
@@ -1467,3 +1469,39 @@ implemented R-280 post-code checkpoint, and S20-S63 are pending. The next safe
 action is one independent audit of the exact post-code execution manifest. On
 GO, exactly one fresh-root complete command is eligible; no real audio or S20
 work is authorized before that verdict.
+
+## OWNER-P40-01 priority-overlay checkpoint
+
+The owner accepted
+`MAF + Frozen Neural Residual + Acoustic DNA + Shared Capture Operator + Truth`
+as the highest-priority research direction. Timestamp/Law-State work remains a
+persistent-lifetime mechanism but is not the primary -40% rate-distortion
+claim. The prominent target, complete ledger, output boundary, sources, and
+kill gates are in `!!!!!!!!!!_MINUS_40_CODEC_PRIORITY.md`.
+
+Stable panel `R204-63-V1` and its SHA-256 remain unchanged. All 63 states are
+recoverable:
+
+- S01-S18: resolved exactly as previously recorded;
+- S19: preserved and owner-suspended at the implemented R-280 post-code
+  checkpoint without reinterpretation;
+- S20-S30: pending;
+- S31-S44: pending stable steps whose anonymous separation, route/capture,
+  room, global RDO, entropy, and learned-asset mechanisms are specialized by
+  OWNER-P40-01;
+- S45-S46: pending motif steps;
+- S47-S52: pending GPU, proposer, integration, and conformance steps specialized
+  by OWNER-P40-01;
+- S53-S63: pending optimization, platform, player, release, and post-release
+  steps.
+
+Current OWNER-P40 evidence status is independent final-audit NO-GO pending
+re-audit of the remediated documentation candidate. Main-0, CIBS, ABI, VERSION,
+Orkela, and codec output remain unchanged. No performance result exists.
+
+The next safe action is a code-specific R-185/R-196 preflight for P40-A: freeze
+the incumbent Truth tokenization and model family; implement one bit-exact
+conditional-entropy shadow; run full Mozart and long speech first; then run the
+complete registered comparison against the immediately preceding Resonith
+generation and a freshly swept maximum-effort official Opus frontier before
+P40-B begins.

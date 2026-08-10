@@ -172,3 +172,52 @@ permission exist. Credentials remain in the operating-system credential store.
 The provider interface accepts structured, time-bounded proposals only; no
 provider output can define Truth, enter the decoder, or make offline encoding
 unavailable.
+
+## 9. OWNER-P40-01 frozen-neural Foundry lane
+
+The highest-priority research lane adds four competing, fully paid candidates
+to the existing Foundry rather than replacing its direct-Truth incumbent:
+
+1. a frozen learned entropy model over incumbent Truth symbols with bit-exact
+   decoded PCM;
+2. one registered bounded int8 residual graph that consumes a paid latent,
+   synthesized MAF/Capture signal, and bounded decoder-visible causal state;
+3. a quantized per-track or per-component Acoustic DNA adapter;
+4. a shared Capture operator for recurring channel, room, microphone, and
+   mastering response.
+
+The first shadow freezes observations, train/evaluation split, tokenization,
+model family, arithmetic, and complete byte ledger before fitting. The second
+freezes graph topology, weights, quantizers, rounding, saturation, model ID and
+hash, operation bound, working memory, page independence, checkpoints, parser,
+and independent decoder before real-audio admission.
+
+The conditional-entropy shadow contains no waveform predictor. It models the
+incumbent Truth-symbol probability from bounded decoder-visible context and
+must preserve the incumbent decoded PCM bit for bit. The later residual graph
+has an exact page reset or complete checkpoint, cannot inspect future PCM or
+encoder-only features, and publishes its maximum causal history.
+
+For every candidate, Foundry minimizes:
+
+```text
+container + registered model + Acoustic DNA + MAF laws/events
++ Capture + stochastic/transient state + learned latent
++ final Truth + seek/index/integrity + distortion + decoder cost
+```
+
+Model and adapter fitting may use CUDA and unshipped Python orchestration. The
+released decoder uses only the frozen finite integer graph and preserves a
+byte-identical incumbent direct-Truth fallback. A cloud or semantic proposer
+cannot supply model
+weights, change decoding, or become necessary for encoding.
+
+Fidelity and enhancement are optimized separately. Only microphone-domain
+Fidelity may satisfy the codec/Opus objective. A Restored Master proposal has
+its own bytes, model, compute, memory, delay, provenance, reference, and
+listening report and cannot compensate for a Fidelity loss.
+
+Evaluation publishes both complete Fidelity stream bytes and decoder/system
+footprint. The finite model registry and train/validation/evaluation split are
+frozen before held-out inputs; any model value chosen with an evaluation item
+is per-file payload. Post-hoc registration is forbidden.
