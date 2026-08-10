@@ -261,6 +261,12 @@ from .stateful import (
     encode_stateful_rdo_samples,
     encode_stateful_samples,
 )
+from .transient_sparse import SparseTransientEvent, pack_tse1, unpack_tse1
+from .transient_truth_candidate import (
+    SparseTransientTruthResult,
+    decode_sparse_transient_truth_candidate,
+    encode_sparse_transient_truth_candidate,
+)
 from .wav_io import (
     read_pcm16_channels,
     read_pcm16_mono,
@@ -301,6 +307,8 @@ __all__ = [
     "CachedAdditiveOracleResult",
     "DecodeResult",
     "EncodeResult",
+    "SparseTransientEvent",
+    "SparseTransientTruthResult",
     "FoundryCudaError",
     "FoundryCudaEvidence",
     "FactorizedLatentField",
@@ -399,9 +407,13 @@ __all__ = [
     "pack_main0_state_stream",
     "pack_main0_independent_stream",
     "pack_registry_model",
+    "pack_tse1",
+    "unpack_tse1",
     "decode_stateful_bytes",
+    "decode_sparse_transient_truth_candidate",
     "encode_stateful_samples",
     "encode_stateful_rdo_samples",
+    "encode_sparse_transient_truth_candidate",
     "PhaseTrajectory",
     "ResidualPacket",
     "decode_liftpack",

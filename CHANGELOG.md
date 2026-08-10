@@ -11,6 +11,14 @@ version.
 
 ### Evidence and repository history
 
+- Preserved the R-278 through R-280 S19 implementation checkpoint without
+  claiming codec admission. The persistent TSE1 callback session, optional
+  all-or-none native capability, terminal complete runner, and typed fail-closed
+  Windows peak-RSS measurement are implemented. Focused validation on the
+  synchronized source passes the native transient executable and all 9 Python
+  tests. Real-audio execution and S20 remain blocked pending the exact post-code
+  execution audit; no codec, RDO, threshold, profile, version, or release claim
+  changes.
 - Froze and independently approved the R-277/S19 bounded sparse transient-event
   experiment. The exact TSE1 grammar uses sample-addressed non-overlapping
   integer-Haar events plus one accepted-S12 residual Truth, with checked

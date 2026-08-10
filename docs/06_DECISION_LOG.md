@@ -12071,3 +12071,66 @@ i32 end_gain_q15
 - GO authorizes the allowlisted implementation and focused synthetic tests
   only. A separately sealed post-implementation manifest and independent GO
   are mandatory before the long speech, drum controls, corpus, or Opus run.
+
+## R-278 — S19 post-implementation NO-GO remediation
+
+- Date: 2026-08-03
+- Status: **SEALED CANDIDATE; SECOND INDEPENDENT EXECUTION GO PENDING**.
+- The first implementation snapshot correctly reconstructed TSE1 but violated
+  the callback contract by reparsing and copying the bank per partition. It is
+  superseded by one persistent validated session with precomputed channel spans
+  and allocation/parse/transform-free callback mixing.
+- Focused evidence now covers all 1,027 declared vectors, 103 malformed/profile
+  mutations, four callback partitions and eight seeks with zero failures.
+- The impossible independent support-sum and payload-size overflow vectors are
+  replaced by confirmed upper-bound proofs and explicit invalid-header probes.
+- Byte-smaller quality failures now emit exact S12 fallback; circular coherence,
+  short-gate exact rational savings, pre-echo, controls, typed resource fallback
+  and two-run identities are explicit.
+- Sealed execution manifest SHA-256 is
+  `bb2d5e32fcdb1fa94fbab440d44c7a681f79e0b5591b480221a99a9bfb2851e6`.
+  No real audio may run until the same independent auditor re-checks that exact
+  package and issues GO.
+
+## R-279 — S19 terminal runner scope reduction
+
+- Date: 2026-08-03
+- Status: **INDEPENDENT PRE-CODE GO; REAL AUDIO REMAINS BLOCKED**.
+- The R-278 execution package is rejected for real audio because its aggregate
+  synthetic and short verdicts omit already-computed failures, externally
+  callable phases do not enforce the required order/identity chain, and its
+  resource/fallback and runtime-manifest claims are incomplete.
+- A proposed launcher, process-tree monitor, crash-injection matrix, and
+  multi-receipt protocol were independently judged unnecessary after applying
+  R-211. R-279 instead authorizes one existing-runner `complete` transaction:
+  long 1, identical long 2, short 1, and identical short 2. Only the final
+  embedded aggregate may PASS.
+- The runner must close the new manifest with stdlib-only checks before
+  scientific/project imports, own fresh non-reparse output paths, reopen/hash/
+  independently decode every retained selected stream, and stop immediately on
+  a typed failure. Peak RSS is command-lifetime process evidence; phase wall
+  and CPU are deltas; thread and CPU-only backend fields are configuration
+  declarations rather than utilization measurements.
+- Resource recovery is separate from a failed candidate interval. Exact Truth
+  fallback is claimed only when its newly retained file reopens, hashes, and
+  decodes correctly. No codec, proposal, RDO, quality, or S12-default change is
+  authorized.
+- The complete pre-code record is
+  `docs/reviews/R279_S19_TERMINAL_RUNNER_REMEDIATION_2026-08-03.md`.
+
+## R-280 — S19 optional-TSE1 and typed Windows RSS remediation
+
+- Date: 2026-08-03
+- Status: **IMPLEMENTED; POST-CODE EXECUTION AUDIT PENDING**.
+- The first complete command failed before reading audio because the current
+  wrapper required TSE1 exports from the immutable pre-TSE1 S12 Core. TSE1 is
+  now an all-or-none optional native capability; partial export sets fail
+  closed, while ordinary S12 decode remains PCM-identical to the candidate.
+- The next sealed command stopped at long-1 with exact S12 fallback because an
+  untyped `ctypes` call truncated the 64-bit Windows pseudo-HANDLE and made RSS
+  unavailable. Typed WinAPI declarations produce a positive peak RSS in a
+  controlled replay. The root-b receipt SHA-256 is
+  `fe0a49c858bee3c6c7bdb76f7ad6bd087618370cece93a76318101006d5ef99f`.
+- No codec, RDO, threshold, or resource-ceiling change is made. The exact
+  rationale and gate are in
+  `docs/reviews/R280_S19_RSS_ABI_REMEDIATION_2026-08-03.md`.

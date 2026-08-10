@@ -15,12 +15,13 @@ Canonical plan:
 
 Repository branch: `codex/maf-s15-s12-restart`
 
-Repository HEAD and public branch before the R-276 documentation package:
-`90faef32cd81fe2c87d76e7e0314525f540abf14`
+Repository source base before the R-278 through R-280 checkpoint package:
+`dd6826dfd00d42ef121a24c2d3df4d419a697533`
 
-Worktree state: tracked R-275 implementation closure is synchronized. The
-R-276 documentation package is uncommitted. Unrelated untracked files are
-outside project edits and must not be staged, moved, modified, or removed.
+Worktree state: the explicit R-278 through R-280 S19 implementation allowlist
+is ready for a checkpoint commit. Unrelated R-205 evidence, profiler output,
+the R-243 fixture, and the user-owned planning directory are outside this
+checkpoint and must not be staged, moved, modified, or removed.
 
 Historical `git status --porcelain=v1 -uall` identity at the R-205 V26
 implementation checkpoint (retained evidence, not the current worktree):
@@ -34,7 +35,8 @@ implementation checkpoint (retained evidence, not the current worktree):
 - `S01`–`S18`: resolved. S17 is terminal no-change for exact R-271 after a
   profile-bound failure; S18 is not applicable because no S17 candidate was
   published.
-- `S19`: active; evidence-first transient-event theory and pre-code audit next.
+- `S19`: active; R-280 implementation complete and exact post-code execution
+  audit pending.
 - `S20`–`S63`: pending.
 
 Accepted evidence: R-223 independently admits the saved R-221 complete
@@ -1440,3 +1442,28 @@ All 63 stable IDs remain visible: S01-S18 are resolved, S19 is active, and
 S20-S63 are pending. The next action is the allowlisted implementation and
 focused synthetic conformance only. Real audio remains blocked until a
 post-implementation execution manifest and independent GO.
+
+## R-278 through R-280 S19 implementation checkpoint
+
+S19 remains active. R-278 replaced callback-time TSE1 parsing and bank copying
+with one persistent validated session, precomputed channel spans, and an
+allocation/parse/transform-free callback mix. R-279 reduced the real-audio
+evidence path to one existing-runner `complete` transaction with a single
+terminal aggregate. R-280 made TSE1 an all-or-none optional native capability
+and corrected the Windows peak-RSS ABI with typed fail-closed WinAPI calls.
+
+The R-280 changes do not alter codec syntax, proposal selection, RDO,
+thresholds, resource ceilings, accepted S12 output, or release status. Root-b
+evidence remains immutable at receipt SHA-256
+`fe0a49c858bee3c6c7bdb76f7ad6bd087618370cece93a76318101006d5ef99f`.
+
+Focused validation on 2026-08-10 passed:
+
+- `build/r277-s19-cpp23-clang22-ninja/resonith_transient_sparse_test.exe`;
+- `tests/test_transient_sparse.py`: 9/9.
+
+All 63 stable IDs remain visible: S01-S18 are resolved, S19 is active at the
+implemented R-280 post-code checkpoint, and S20-S63 are pending. The next safe
+action is one independent audit of the exact post-code execution manifest. On
+GO, exactly one fresh-root complete command is eligible; no real audio or S20
+work is authorized before that verdict.

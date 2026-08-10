@@ -32,6 +32,7 @@ set(RESONITH_CORE_SOURCES
     src/seek.cpp
     src/status.cpp
     src/stream.cpp
+    src/transient_sparse.cpp
     src/trajectory.cpp
 )
 
@@ -604,6 +605,15 @@ if(BUILD_TESTING)
     set_target_properties(resonith_inharmonic_field_test PROPERTIES CXX_EXTENSIONS OFF)
     resonith_enable_warnings(resonith_inharmonic_field_test)
     add_test(NAME inharmonic_field_conformance COMMAND resonith_inharmonic_field_test)
+
+    add_executable(resonith_transient_sparse_test
+        tests/transient_sparse_test.cpp
+    )
+    target_compile_features(resonith_transient_sparse_test PRIVATE cxx_std_23)
+    target_link_libraries(resonith_transient_sparse_test PRIVATE Resonith::Core)
+    set_target_properties(resonith_transient_sparse_test PROPERTIES CXX_EXTENSIONS OFF)
+    resonith_enable_warnings(resonith_transient_sparse_test)
+    add_test(NAME transient_sparse_conformance COMMAND resonith_transient_sparse_test)
 
     add_executable(resonith_partial_graph_test
         tests/partial_graph_test.cpp

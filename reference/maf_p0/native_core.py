@@ -192,6 +192,34 @@ class _MafTypedSession(ctypes.Structure):
     ]
 
 
+class _Tse1Inspection(ctypes.Structure):
+    _fields_ = [
+        ("total_frames", ctypes.c_uint32), ("sample_rate", ctypes.c_uint32),
+        ("event_count", ctypes.c_uint32), ("coefficient_count", ctypes.c_uint32),
+        ("support_sample_count", ctypes.c_uint32), ("payload_bytes", ctypes.c_uint32),
+        ("resource_score", ctypes.c_uint64),
+        ("channels", ctypes.c_uint16), ("reserved", ctypes.c_uint16),
+    ]
+class _Tse1Index(ctypes.Structure):
+    _fields_ = [
+        ("onset", ctypes.c_uint32), ("bank_offset", ctypes.c_uint32),
+        ("support", ctypes.c_uint16), ("channel", ctypes.c_uint8),
+        ("reserved", ctypes.c_uint8),
+    ]
+class _OperationBudget(ctypes.Structure):
+    _fields_ = [("remaining", ctypes.c_uint64)]
+class _Tse1Session(ctypes.Structure):
+    _fields_ = [
+        ("bank", ctypes.POINTER(ctypes.c_int16)),
+        ("index", ctypes.POINTER(_Tse1Index)),
+        ("bank_samples", ctypes.c_size_t), ("event_count", ctypes.c_size_t),
+        ("total_frames", ctypes.c_uint32),
+        ("channel_begin", ctypes.c_uint32 * 8),
+        ("channel_end", ctypes.c_uint32 * 8),
+        ("channels", ctypes.c_uint16), ("reserved", ctypes.c_uint16),
+    ]
+
+
 class _LappedFiniteRequirements(ctypes.Structure):
     _fields_ = [
         ("transform_frame_count", ctypes.c_uint32),
@@ -566,6 +594,20 @@ class NativeMafTypedDecodeResult:
     workspace_bytes: int
 
 
+@dataclass(frozen=True)
+class NativeSparseTransientSession:
+    """Persistent validated TSE1 bank, index, and callback session."""
+
+    bank: np.ndarray
+    event_count: int
+    total_frames: int
+    sample_rate: int
+    channels: int
+    coefficient_count: int
+    resource_score: int
+    _bank_owner: object
+    _index_owner: object
+    _native: _Tse1Session
 class NativeMain0Decoder:
     """Allocation-explicit host wrapper around `resonith_main0_decode`."""
 
@@ -832,6 +874,7 @@ class NativeMain0Decoder:
             ctypes.POINTER(ctypes.c_uint32),
         ]
         self._library.resonith_maf_typed_render.restype = ctypes.c_int
+        self._configure_sparse_transient_abi(byte_pointer)
         self._library.resonith_lapped_packet_open.argtypes = [
             byte_pointer,
             ctypes.c_size_t,
@@ -870,12 +913,108 @@ class NativeMain0Decoder:
         self._library.resonith_status_string.argtypes = [ctypes.c_int]
         self._library.resonith_status_string.restype = ctypes.c_char_p
 
+    def _configure_sparse_transient_abi(self, byte_pointer: type) -> None:
+        names = (
+            "resonith_tse1_inspect", "resonith_tse1_expand",
+            "resonith_tse1_session_open", "resonith_tse1_session_mix",
+        )
+        present = tuple(hasattr(self._library, name) for name in names)
+        if any(present) and not all(present):
+            raise RuntimeError("native core exposes a partial TSE1 ABI")
+        self._supports_sparse_transients = all(present)
+        if not self._supports_sparse_transients:
+            return
+        signatures = (
+            ("resonith_tse1_inspect", [byte_pointer, ctypes.c_size_t,
+                ctypes.POINTER(_Tse1Inspection)]),
+            ("resonith_tse1_expand", [byte_pointer, ctypes.c_size_t,
+                ctypes.POINTER(ctypes.c_int16), ctypes.c_size_t,
+                ctypes.POINTER(_Tse1Index), ctypes.c_size_t,
+                ctypes.POINTER(_OperationBudget)]),
+            ("resonith_tse1_session_open", [ctypes.POINTER(ctypes.c_int16),
+                ctypes.c_size_t, ctypes.POINTER(_Tse1Index), ctypes.c_size_t,
+                ctypes.c_uint32, ctypes.c_uint16, ctypes.POINTER(_Tse1Session)]),
+            ("resonith_tse1_session_mix", [ctypes.POINTER(_Tse1Session),
+                ctypes.c_uint32, ctypes.c_size_t, ctypes.POINTER(ctypes.c_int16),
+                ctypes.c_size_t]),
+        )
+        for name, arguments in signatures:
+            function = getattr(self._library, name)
+            function.argtypes = arguments
+            function.restype = ctypes.c_int
+
     def _check(self, status: int) -> None:
         if status == 0:
             return
         raw = self._library.resonith_status_string(status)
         message = "unknown status" if raw is None else raw.decode("ascii")
         raise NativeCoreError(status, message)
+
+    def open_sparse_transients(self, payload: bytes) -> NativeSparseTransientSession:
+        """Validate and expand TSE1 once into persistent callback state."""
+        if not self._supports_sparse_transients:
+            raise RuntimeError("native core does not support the TSE1 ABI")
+        source = self._input_buffer(payload)
+        inspection = _Tse1Inspection()
+        self._check(self._library.resonith_tse1_inspect(
+            source, len(payload), ctypes.byref(inspection)
+        ))
+        bank_owner = (ctypes.c_int16 * inspection.support_sample_count)()
+        index_owner = (_Tse1Index * inspection.event_count)()
+        budget = _OperationBudget(inspection.resource_score)
+        self._check(self._library.resonith_tse1_expand(
+            source,
+            len(payload),
+            bank_owner,
+            inspection.support_sample_count,
+            index_owner,
+            inspection.event_count,
+            ctypes.byref(budget),
+        ))
+        if budget.remaining != 0:
+            raise RuntimeError("native TSE1 resource score differs from inspect")
+        session = _Tse1Session()
+        self._check(self._library.resonith_tse1_session_open(
+            bank_owner, inspection.support_sample_count,
+            index_owner, inspection.event_count,
+            inspection.total_frames, inspection.channels,
+            ctypes.byref(session),
+        ))
+        bank = np.ctypeslib.as_array(bank_owner)
+        bank.flags.writeable = False
+        return NativeSparseTransientSession(
+            bank, inspection.event_count,
+            inspection.total_frames,
+            inspection.sample_rate,
+            inspection.channels,
+            inspection.coefficient_count,
+            inspection.resource_score,
+            bank_owner, index_owner, session,
+        )
+
+    def mix_sparse_transient_session(
+        self,
+        session: NativeSparseTransientSession,
+        frame_major_pcm: np.ndarray,
+        *,
+        start_frame: int = 0,
+    ) -> np.ndarray:
+        """Mix in place without parsing, transform, allocation, or full scan."""
+        output = np.asarray(frame_major_pcm)
+        if (output.dtype != np.int16 or output.ndim != 2
+                or not output.flags.c_contiguous or not output.flags.writeable):
+            raise TypeError("native TSE1 mix requires frame-major PCM16")
+        if (output.shape[1] != session.channels or start_frame < 0
+                or start_frame + output.shape[0] > session.total_frames):
+            raise ValueError("native TSE1 mix configuration differs")
+        self._check(self._library.resonith_tse1_session_mix(
+            ctypes.byref(session._native),
+            start_frame,
+            output.shape[0],
+            output.ctypes.data_as(ctypes.POINTER(ctypes.c_int16)),
+            output.size,
+        ))
+        return output
 
     @staticmethod
     def _input_buffer(payload: bytes) -> ctypes.Array:

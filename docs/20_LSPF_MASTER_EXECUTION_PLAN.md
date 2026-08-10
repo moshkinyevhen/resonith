@@ -649,3 +649,40 @@ never received a codec byte/quality verdict.
 The complete classification and independent audit are recorded in
 [`reviews/R276_RESOURCE_VERDICT_AND_RECOVERY_AUDIT_2026-08-03.md`](reviews/R276_RESOURCE_VERDICT_AND_RECOVERY_AUDIT_2026-08-03.md).
 No stable step is added, removed, renumbered, or reordered.
+
+## 18. R-278 S19 sealed execution checkpoint
+
+S19 remains the active stable-panel step. The initial post-code snapshot was
+independently rejected because its host wrapper rebuilt the transient bank in
+each callback and its evidence did not cover the complete frozen vector set.
+The remediated candidate now uses one persistent validated bank/index session,
+precomputed per-channel spans, complete focused vectors, exact quality fallback
+and typed resource receipts. The package is sealed by execution-manifest
+SHA-256 `bb2d5e32fcdb1fa94fbab440d44c7a681f79e0b5591b480221a99a9bfb2851e6`.
+
+The next action is not another implementation or broad test: the same
+independent auditor must issue GO/NO-GO for this exact hash set. On GO, execute
+long run 1, then long run 2 and require byte/PCM identity; only two long PASS
+runs unlock the two short runs. S20 remains blocked until S19 admission.
+
+## 19. R-279 S19 terminal runner checkpoint
+
+The R-278 package received execution NO-GO on runner semantics, not on TSE1 or
+its persistent decoder. R-279 received independent pre-code GO for one bounded
+scope reduction: the existing runner performs the complete long-1, long-2,
+short-1, short-2 chain in one process and emits one final aggregate receipt.
+It makes no process-tree, observed-thread, GPU-utilization, or crash-atomicity
+claim. A new exact execution manifest and independent post-code GO remain
+mandatory before the single real-audio command. S19 remains active; S20 remains
+blocked.
+
+## 20. R-280 S19 execution-instrument remediation checkpoint
+
+The first R-279 launch failed before audio on an optional-ABI compatibility
+defect; the next launch produced a typed `PROFILE_NEGATIVE` with exact S12
+fallback because the Windows RSS query had an untyped 64-bit HANDLE. Neither
+event is a codec verdict. TSE1 capability discovery and the RSS WinAPI ABI are
+now explicit and focused tests pass, without changing the S19 algorithm or its
+limits. Root-b evidence remains immutable. One fresh root-c command remains
+blocked until the exact post-code manifest receives independent GO. S19 stays
+active and S20 stays blocked.

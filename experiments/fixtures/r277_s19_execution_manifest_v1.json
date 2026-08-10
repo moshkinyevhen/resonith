@@ -1,0 +1,148 @@
+{
+  "schema": "resonith-r277-s19-execution-manifest-1",
+  "status": "SEALED_CANDIDATE_REAL_AUDIO_BLOCKED_PENDING_INDEPENDENT_GO",
+  "authority": {
+    "path": "experiments/fixtures/r277_s19_authority_v1.json",
+    "sha256": "873c2e1d8f11288816ab3f1f7af39b8ed81ac903c5296a0238d8bf01e3f2b862"
+  },
+  "source_revision_before_implementation": "dd6826dfd00d42ef121a24c2d3df4d419a697533",
+  "allowlisted_implementation": [
+    {
+      "path": "reference/maf_p0/transient_sparse.py",
+      "sha256": "9d2b841d48528526b7d17d9d65de782391bafdfce29273ac89674fd8ce754ee0",
+      "added_lines": 393,
+      "maximum_added_lines": 520
+    },
+    {
+      "path": "reference/maf_p0/transient_truth_candidate.py",
+      "sha256": "b6b43ec685940d275f91e30f2f0d22714d53be6e8fc2c84515929c9734adadef",
+      "added_lines": 335,
+      "maximum_added_lines": 360
+    },
+    {
+      "path": "reference/maf_p0/native_core.py",
+      "sha256": "fbe8cd90eb158fc2c4bf492224f3a0b5497c26ccba889fc582a45f34286e1614",
+      "changed_lines": 140,
+      "maximum_changed_lines": 140
+    },
+    {
+      "path": "reference/maf_p0/__init__.py",
+      "sha256": "a440cdd4a6817407f3d5772d82b240786075c0e2915e27adc3fc60c231ea254b",
+      "changed_lines": 12,
+      "maximum_changed_lines": 24
+    },
+    {
+      "path": "native/include/resonith/transient_sparse.h",
+      "sha256": "3eddc5c3f6bd91974bca6a662b77a5a1b2e2917766be455829a62f4bf887f46f",
+      "added_lines": 105,
+      "maximum_added_lines": 180
+    },
+    {
+      "path": "native/src/transient_sparse.cpp",
+      "sha256": "340a1acafd486ced3f2177a7062af2cc4657020e3e90bb80d82a490f3ff8601b",
+      "added_lines": 528,
+      "maximum_added_lines": 720
+    },
+    {
+      "path": "native/tests/transient_sparse_test.cpp",
+      "sha256": "21ed67a2ddb021d30c9ad4f9ce3b36b2423eb2cf6dfddcf99a75e90317a61b8b",
+      "added_lines": 155,
+      "maximum_added_lines": 620
+    },
+    {
+      "path": "native/CMakeLists.txt",
+      "sha256": "ed9d215e083464262c30abdc187ecfe3f7f6a80b2e8577ec50e9efe77aaa7971",
+      "changed_lines": 10,
+      "maximum_changed_lines": 36
+    },
+    {
+      "path": "tests/test_transient_sparse.py",
+      "sha256": "a78ad4d4593f25d75a02ac210f6fdd532eb9a455a5f2d77cf8cc8c967438898b",
+      "added_lines": 287,
+      "maximum_added_lines": 420
+    },
+    {
+      "path": "experiments/r277_s19_sparse_transient_gate.py",
+      "sha256": "ef4f2fc12522a7f555faeaea0bdacb83e541b89885204bf7d19cae014299a7dc",
+      "added_lines": 886,
+      "maximum_added_lines": 900
+    }
+  ],
+  "total_added_or_changed_lines": 2851,
+  "maximum_total_added_or_changed_lines": 3920,
+  "binaries": {
+    "immutable_s12_core": {
+      "path": "G:/Resonith/artifacts/r277-s19-authority/s12-baseline-core.dll",
+      "bytes": 1211904,
+      "sha256": "f22e3e002f15c811a250446fa08e586805d0cd7b88a8f362ad96e42af85326ba"
+    },
+    "candidate_core": {
+      "path": "G:/Resonith/build/r277-s19-cpp23-clang22-ninja/libresonith_core_shared.dll",
+      "bytes": 1220096,
+      "sha256": "2209e76bf2cfe0caea4cc475acf5a86abda0fac3d9ac4409e3733fe052e033fe"
+    },
+    "native_conformance": {
+      "path": "G:/Resonith/build/r277-s19-cpp23-clang22-ninja/resonith_transient_sparse_test.exe",
+      "bytes": 1461760,
+      "sha256": "3bcad54314b6f2df4248abae7e0f7a0e7f9018f33b98d9bfa225137d6f93317e"
+    }
+  },
+  "toolchain": {
+    "python": {
+      "version": "3.14.6",
+      "path": "G:/Resonith/artifacts/tools/python-3.14.6-amd64/python.exe",
+      "sha256": "03168c01b7b7491423350e82c26fee71f35b43694d1319d3c668bda6903a0c38"
+    },
+    "cmake": {
+      "version": "4.4.0",
+      "path": "G:/Resonith/artifacts/tools/cmake-4.4.0-windows-x86_64/bin/cmake.exe",
+      "sha256": "4510f1883dfad3238602bae9a7a4b441fb4a931a643604aa44336710b6be5f6f"
+    },
+    "clang_cpp": {
+      "version": "22.1.8",
+      "language": "C++23",
+      "path": "G:/Resonith/artifacts/tools/llvm-mingw-20260616-ucrt-x86_64/llvm-mingw-20260616-ucrt-x86_64/bin/clang++.exe",
+      "sha256": "a8b7a614eeadd9105f814be3701a7f312cda4cea51751b75b408c16100c94e85"
+    },
+    "ninja": {
+      "version": "1.13.2",
+      "path": "G:/Resonith/artifacts/tools/ninja-1.13.2-windows-x86_64/ninja.exe",
+      "sha256": "e52a7ad9538d9618c67a0bd777964e2eec8a30f68b810a2f6adce1f2daf847b8"
+    },
+    "numpy": "2.5.1",
+    "scipy": "1.18.0",
+    "pystoi": "0.4.1"
+  },
+  "focused_execution": {
+    "native_command": "G:/Resonith/artifacts/tools/cmake-4.4.0-windows-x86_64/bin/ctest.exe --test-dir G:/Resonith/build/r277-s19-cpp23-clang22-ninja -R ^transient_sparse_conformance$ --output-on-failure",
+    "native_expected": "exactly one selected test passes",
+    "python_command": "set PYTHONPATH=G:/Resonith;G:/Resonith/reference && set RESONITH_NATIVE_CORE=G:/Resonith/build/r277-s19-cpp23-clang22-ninja/libresonith_core_shared.dll && G:/Resonith/artifacts/tools/python-3.14.6-amd64/python.exe -m pytest -q G:/Resonith/tests/test_transient_sparse.py",
+    "python_expected": "5 passed",
+    "synthetic_command": "set PYTHONPATH=G:/Resonith;G:/Resonith/reference && G:/Resonith/artifacts/tools/python-3.14.6-amd64/python.exe G:/Resonith/experiments/r277_s19_sparse_transient_gate.py --phase synthetic --output G:/Resonith/artifacts/r277-s19-sparse-transient/synthetic-receipt.json",
+    "synthetic_expected": "1027 vectors, 103 malformed/profile mutations, four callback partitions and eight seek positions; zero failures and scalar/native identity",
+    "synthetic_receipt": {
+      "path": "G:/Resonith/artifacts/r277-s19-sparse-transient/synthetic-receipt.json",
+      "bytes": 1085,
+      "sha256": "c934b9487d6608f32140aa9ffc64a846dab547fdbf7db86533db47ac8a305eb4"
+    }
+  },
+  "proposed_first_real_execution": {
+    "run_1_command": "set PYTHONPATH=G:/Resonith;G:/Resonith/reference && G:/Resonith/artifacts/tools/python-3.14.6-amd64/python.exe G:/Resonith/experiments/r277_s19_sparse_transient_gate.py --phase long --run-id 1 --execution-manifest-sha256 APPROVED_SHA256 --output G:/Resonith/artifacts/r277-s19-sparse-transient/long-receipt-run-1.json",
+    "run_2_command": "set PYTHONPATH=G:/Resonith;G:/Resonith/reference && G:/Resonith/artifacts/tools/python-3.14.6-amd64/python.exe G:/Resonith/experiments/r277_s19_sparse_transient_gate.py --phase long --run-id 2 --execution-manifest-sha256 APPROVED_SHA256 --output G:/Resonith/artifacts/r277-s19-sparse-transient/long-receipt-run-2.json",
+    "short_commands_after_two_identical_long_passes": "repeat --phase short with --run-id 1 and 2, the approved manifest SHA-256 and distinct receipts",
+    "input_path": "G:/Resonith/artifacts/corpus/librispeech-r220/librispeech-speaker-long-5min.wav",
+    "input_sha256": "0191f7d14edfc27ec9f0354adc9cbba77fc2482c5fd09505ffc5463ecb7316c8",
+    "incumbent_path": "G:/Resonith/artifacts/r220-speech-direct/long-speech/resonith/challenger.resonith",
+    "incumbent_sha256": "88934249d609f2ead3d9402226561e65d3c2652bc34ac3039021b5f7e0422ab7",
+    "terminal_pass": "at least one selected event AND strictly fewer complete bytes than S12 AND every frozen quality/resource guard passes",
+    "terminal_fail": "zero selected events OR no strict complete-byte win OR any quality/resource/identity failure; no short gate runs",
+    "profile_negative": "7200 second wall or 8 GiB peak RSS hit emits exact incumbent fallback receipt; mechanism remains eligible only for separately audited S47/S48 streaming recovery"
+  },
+  "resolved_pre_execution_proof": {
+    "id": "derived-profile-vector-feasibility",
+    "status": "INDEPENDENTLY_CONFIRMED_REDUNDANT_BOUNDS",
+    "maximum_support_sum": 2097152,
+    "maximum_canonical_payload_bytes": 757288,
+    "detail": "Independent audit proved the two requested independently overflowing canonical vectors impossible. They are replaced by the written upper-bound proofs plus early rejection of noncanonical header declarations for 4097 events, 131073 coefficients, 2097153 support samples and 2097153 payload bytes."
+  }
+}
