@@ -11,6 +11,11 @@ version.
 
 ### Evidence and repository history
 
+- Added the December 2026 development plan ([PLAN-2026-12.md](PLAN-2026-12.md), Russian copy
+  [PLAN-2026-12.ru.md](PLAN-2026-12.ru.md)) and the verbatim gpt-6.2-astra consultation
+  ([astra-2026-12-10-codec.md](astra-2026-12-10-codec.md)). Planning record only: it changes no codec code,
+  syntax, ABI, version, Orkela behavior, or performance claim.
+
 - Preserved the R-278 through R-280 S19 implementation checkpoint without
   claiming codec admission. The persistent TSE1 callback session, optional
   all-or-none native capability, terminal complete runner, and typed fail-closed
